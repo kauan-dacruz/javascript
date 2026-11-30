@@ -17,4 +17,21 @@ function a1(){
     }
 }
 
-console.log()
+function texte1(){
+    const usuarios1 = [{
+        nome: 'Kauan',
+        idade: 24,
+        estadocivil: 'casado'
+    }]
+
+    const usuarios2 = [{
+        nome: 'Lene',
+        idade: 24,
+        estadocivil: 'Casada'
+    }]
+
+    console.log(usuarios1, usuarios2)
+
+}
+
+texte1()
