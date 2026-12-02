@@ -5,11 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu site</title>
     <style>
-
+        body{
+            width: 400px;
+            margin: 0 auto;
+            padding-top: 10px;
+        }
+        div#div1{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: bisque;
+            border-radius: 5px;
+            text-align: center;
+            padding: 5px;
+            
+        }
     </style>
 </head>
-<body>
-    <h1 id="corpo" onmousedown="passandomouse()">Hello, word!</h1>
+<body id="corpo" onmousemove="passandomouse()" onclick="clicar()" onmouseout="sair()" onkeydown="teclapre()">
+
+    <div id="div1">
+        <label id="formulario">
+        <p>A seguir digite sua idade para saber se é maior ou menor!</p>
+        <p>Data Nascimento: <input type="number" id="idade"> <button id="butao" onclick="formulario()">Enviar</button></p>
+        <p id="res">Resultado: </p>
+        </label>
+    </div>
+
 
     <script src="treino01.js"></script>
     
