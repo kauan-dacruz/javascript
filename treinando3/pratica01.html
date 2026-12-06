@@ -4,14 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: black;
+        }
+
+        #div1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            background-color: aqua;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
-    <div>
-        <p>Nome do produto: <input type="text" id="nome"></p>
-        <button id="pe" onclick="p()">Fazer pedido</button>
+    <div id="div1" onmousemove="cor1()" onmouseleave="cor2()" onclick="cor3()">
+        <p>Escolha a quantidade de pizza</p>
+
+        <p id="msg">Quantidade = 0</p>
+
+        <button id="+1" onclick="ma()">+1</button>
+        <button id="-1" onclick="me()">-1</button>
+
+        <button id="pedir" onclick="final()">Enviar pedido</button>
+        <p id="res"></p>
 
     </div>
-
 
     <script src="codigo.js"></script>
 </body>
