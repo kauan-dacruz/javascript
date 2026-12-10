@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>texte</title>
+</head>
+<body>
+    <p>Digite 2 números: <input type="number" id="n1"> <input type="number" id="n2"> <button id="res" onclick="cal()">Calcular</button></p>
+    <hr>
+    <p id="erro"></p>
+    <p id="soma"></p>
+    <p id="sub"></p>
+    <p id="mult"></p>
+    <p id="div"></p>
+    <script>
+        function cal() {
+            var n1 = document.getElementById('n1').value
+            var n2 = document.getElementById('n2').value
+            var res = document.getElementById('res')
+            var erro = document.getElementById('erro')
+            var s = document.getElementById('soma')
+            var su = document.getElementById('sub')
+            var m = document.getElementById('mult')
+            var d = document.getElementById('div')
+            if (n1 === '' || n2 === '') {
+                erro.innerHTML = 'Erro. Apenas números valido'
+            } else {
+                var soma = Number(n1) + Number(n2)
+                var sub = Number(n1) - Number(n2)
+                var mult = Number(n1) * Number(n2)
+                var div = Number(n1) / Number(n2)
+                s.innerHTML = `A soma entre ${n1} + ${n2} = ${soma}`
+                su.innerHTML = `A subtração entre ${n1} - ${n2} = ${sub}`
+                m.innerHTML = `A multiplicação entre ${n1} * ${n2} = ${mult}`
+                d.innerHTML = `A divisão entre ${n1} / ${n2} = ${div}` 
+            }
+        }
+    </script>
+</body>
+</html>

@@ -38,8 +38,3 @@ function cor3() {
     document.getElementById('div1').style.backgroundColor = 'red'
 }*/
 
-function texte() {
-    
-}
-
-console.log(texte())
