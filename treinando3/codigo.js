@@ -39,24 +39,7 @@ function cor3() {
 }*/
 
 function texte() {
-    var contador = 1
-
-    while (contador <= 10) {
-        console.log(`Texte ${contador} !`)
-        contador++
-    }
+    
 }
 
-
-
-function treino() {
-    var contador = 1
-    do { 
-        console.log(`Texte ${contador} !`)
-        contador++
-    } while (contador <= 10)
-}
-
-texte()
-console.log('######')
-treino()
+console.log(texte())
